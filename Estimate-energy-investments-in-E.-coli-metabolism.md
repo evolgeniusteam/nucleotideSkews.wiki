@@ -9,5 +9,5 @@ How-to:
   2. additional R libraries required by 'sybil' : Matrix, lattice, glpkAPI
 
 The contents of folder 'E.coli-models/':
-  * the genome-wide metabolic model 'iJO1366' for E. coli by Orth _et al_ [http://www.ncbi.nlm.nih.gov/pubmed/21988831 (PMID: 21988831)]. 
+  * the genome-wide metabolic model 'iJO1366' for E. coli by Orth _et al_  [PMID: 21988831](http://www.ncbi.nlm.nih.gov/pubmed/21988831),
   * two R script files.
