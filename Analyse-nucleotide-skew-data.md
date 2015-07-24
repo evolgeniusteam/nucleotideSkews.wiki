@@ -6,9 +6,10 @@ abd
 * do statistical tests used in the main text and supplementary text
 
 ### How-to:
-  1.  download a zip file from [https://drive.google.com/open?id=0BwieX-ApVZM5ME11eUxBS0JLc28&authuser=0 here] and unzip it; a folder 'nucleotideSkews2014Rproject' will be created
-  2. launch your "R" application; if you don't have one, please download it from [http://www.r-project.org/ here]. Set the working directory to "/path/to/nucleotideSkews2014Rproject".
-  3. copy and paste the contents of the R source code file : 'nskews_june2014.R' into your R program.
+  1. download all data and source code of this project.
+  2. go to folder 'nucleotideSkews/trunk/', you should be able to file a R source code file 'nskews_July24_2015_chen.R' and a folder 'data_and_other_R_scripts/'.
+  3. start your R session, set the working directory to '/where/your/downloads/nucleotideSkews/trunk/'.
+  4. copy and paste the contents of the R source code file into your R program.
 
 *NOTE:* 
   * a few R libraries including "ggplot2", "caper" and "ape" are required to make the figures; please install them if you haven't done so.
