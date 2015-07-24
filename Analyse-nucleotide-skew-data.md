@@ -1,5 +1,5 @@
-This section allows you use our model to :
-
+This section allows you use our model to : 
+abd
 * analyse the nucleotide skew data,
 * dissect contributions attributed to replication, transcription and translation,
 * plot all main figures and extended data figures 2~6,
