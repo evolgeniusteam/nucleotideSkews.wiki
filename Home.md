@@ -10,4 +10,4 @@ Before you start, you should know how to download codes from GitHub. A common wa
 
 Alternatively, simply go to [the Home page of this project](https://github.com/evolgeniusteam/nucleotideSkews) and click the "Download ZIP" button on the bottom-right of the webpage.
 
-###Please select a topic on the right to continue.
+### Please select a topic on the right to continue.
